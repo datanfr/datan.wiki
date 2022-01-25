@@ -6,6 +6,6 @@ Modify mysql file my.ini and increase max_allowed_packet (to 256Mb ?)
 
 # Format of city codes
 Find below the format of the codes for the cities. 
-* `dpt` - department : 
+## Departments (`dpt`) 
 * `code_commune` - insee city code :  
 * `insee` - whole insee code : 
