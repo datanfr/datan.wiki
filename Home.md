@@ -7,7 +7,7 @@ Modify mysql file my.ini and increase max_allowed_packet (to 256Mb ?)
 # Format of city codes
 Find below the format of the codes for the cities. 
 ## Departments (`dpt`)
-* `01-95 ` for 
+* `01-95` for 
 * `2a-2b` for Corsica 
 * `099` for Français établis hors de France 
 * `971-988` for overseas territories
