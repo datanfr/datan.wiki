@@ -15,4 +15,5 @@ Find below the format of the codes for the cities.
 * `001 --> 999`
 * Keep the hundrer for overseas territories (e.g. `103` for Baie-Mahault)
 ## Whole insee code (`insee`) 
-
+* `01001` 
+* For overseas territories, remove the hundred (e.g. `xxx` for Baie-Mahault)
