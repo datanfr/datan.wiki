@@ -12,5 +12,7 @@ Find below the format of the codes for the cities.
 * `099` for Français établis hors de France 
 * `971-988` for overseas territories
 ## Insee city code (`code_commune`) 
+* `001 --> 999`
+* Keep the hundrer for overseas territories (e.g. `103` for Baie-Mahault)
 ## Whole insee code (`insee`) 
 
